@@ -1,0 +1,13 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="OjNFuD6_l,q_{G/sDVIi" x="0" y="0"></block><block type="device_forever" id="4IVdUjK#q/-$==A^8{%^" x="344" y="50"><statement name="HANDLER"><block type="controls_if" id="Q}?YL9{|N^8zUj9x-J!C"><mutation else="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="_jkHtUZ4wZY/9gme:!,D"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="ymG_+XTti;fT|vPQWZ5y"><field name="OP">GT</field><value name="A"><shadow type="math_number" id="H{GVWF2NyEn|:.jb=4J!"><field name="NUM">0</field></shadow><block type="soundLevel" id="AR_F{toLe=R8~[[7Om=l"></block></value><value name="B"><shadow type="math_number" id="xzN#UTy3hfFZ%#m%uo+/"><field name="NUM">20</field></shadow></value></block></value><statement name="DO0"><block type="device_show_leds" id="QLW,G^4Hvc5s!gz1E.qA"><field name="LEDS">`
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # #
+        `</field><next><block type="device_pause" id="c_;;Jbxqk[)pmjMBx.iK"><value name="pause"><shadow type="timePicker" id="?{rbe3R$tyw2Zb$Vvg.o"><field name="ms">5000</field></shadow></value></block></next></block></statement><statement name="ELSE"><block type="device_show_leds" id="RXGUcNXYh?B0h:*w@H+."><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . # # 
+        . . . # #
+        `</field></block></statement></block></statement></block></xml>
